@@ -1969,6 +1969,7 @@ version = "0.0.0"
 dependencies = [
  "cow-utils",
  "criterion2",
+ "lazy-regex",
  "oxc",
  "oxc_allocator",
  "oxc_ast",
@@ -2434,7 +2435,7 @@ dependencies = [
  "oxc_sourcemap",
  "oxc_span",
  "oxc_str",
- "rustc-hash",
+ "rustc-hash 2.1.2",
 ]
 
 [[package]]
@@ -2444,6 +2445,7 @@ dependencies = [
  "cow-utils",
  "flate2",
  "humansize",
+ "lazy-regex",
  "oxc_allocator",
  "oxc_ast",
  "oxc_codegen",
