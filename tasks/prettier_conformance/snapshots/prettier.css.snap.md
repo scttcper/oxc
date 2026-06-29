@@ -1,9 +1,11 @@
-css compatibility: 114/114 (100.00%), 24 files skipped
+css compatibility: 149/151 (98.68%), 32 files skipped
 
 # Failed
 
 | Spec path | Failed or Passed | Match ratio |
 | :-------- | :--------------: | :---------: |
+| css/escaped-attribute/test.css | 💥 | 76.00% |
+| css/stylefmt-repo/cssnext-example/cssnext-example.css | 💥 | 98.31% |
 
 # Skipped (parse error, TODO: should be ignored or supported)
 
@@ -16,6 +18,7 @@ css compatibility: 114/114 (100.00%), 24 files skipped
 - css/atword/atword.css
 - css/combinator/combinator.css
 - css/comments/selectors.css
+- css/custom-properties/emoji.css
 - css/fill-value/fill.css
 - css/inline-url/inline_url.css
 - css/loose/loose.css
@@ -31,3 +34,10 @@ css compatibility: 114/114 (100.00%), 24 files skipped
 - css/quotes/quotes.css
 - css/selector-list/selectors.css
 - css/selector-string/string.css
+- css/stylefmt-repo/at-media/at-media.css
+- css/stylefmt-repo/ie-hacks/ie-hacks.css
+- css/stylefmt-repo/lowercase/lowercase.css
+- css/stylefmt-repo/nested-mixin/nested-mixin.css
+- css/stylefmt-repo/nested-mixin-2/nested-mixin-2.css
+- css/stylefmt-repo/non-nested-combinator/non-nested-combinator.css
+- css/stylefmt-repo/shorthand-with-sass-variables/shorthand-with-sass-variables.css
