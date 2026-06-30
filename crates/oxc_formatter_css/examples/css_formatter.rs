@@ -20,13 +20,11 @@ fn main() {
     let source_text = std::fs::read_to_string(path)
         .unwrap_or_else(|err| panic!("Failed to read {}: {err}", path.display()));
 
-    let variant = match path.extension().and_then(|e| e.to_str()) {
-        Some("scss") => CssVariant::Scss,
-        Some("less") => CssVariant::Less,
-        _ => CssVariant::Css,
+    let mut options = match path.extension().and_then(|e| e.to_str()) {
+        Some("scss") => CssFormatOptions { variant: CssVariant::Scss, ..Default::default() },
+        Some("less") => CssFormatOptions { variant: CssVariant::Less, ..Default::default() },
+        _ => CssFormatOptions { variant: CssVariant::Css, ..Default::default() },
     };
-
-    let mut options = CssFormatOptions { variant, ..CssFormatOptions::default() };
     if let Some(width) = line_width {
         options.line_width = width.try_into().unwrap();
     }
